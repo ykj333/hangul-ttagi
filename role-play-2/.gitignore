@@ -1,0 +1,8 @@
+/node_modules/
+/.next/
+/out/
+/.vercel/
+.env*
+!.env.example
+OPENAI_API_KEY.txt
+*.log
